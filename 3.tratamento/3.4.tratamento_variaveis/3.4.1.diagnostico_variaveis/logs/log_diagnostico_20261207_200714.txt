@@ -1,0 +1,1 @@
+2026-12-07 20:07:14,485 - INFO - Iniciando diagnóstico das variáveis.

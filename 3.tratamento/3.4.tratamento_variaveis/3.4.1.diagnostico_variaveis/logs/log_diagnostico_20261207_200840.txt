@@ -1,0 +1,8 @@
+2026-12-07 20:08:40,401 - INFO - Iniciando diagnóstico das variáveis.
+2026-12-07 20:08:40,507 - INFO - Registros de treino: 4436
+2026-12-07 20:08:40,508 - INFO - Registros de teste: 1902
+2026-12-07 20:08:40,665 - INFO - Diagnóstico concluído.
+2026-12-07 20:08:40,665 - INFO - Total de variáveis analisadas: 46
+2026-12-07 20:08:40,667 - INFO - Total de variáveis numéricas no pandas: 38
+2026-12-07 20:08:40,667 - INFO - Relatório gerado em: C:\Users\User\Desktop\ic\predicao-hospitalizacoes-agrotoxico\3.tratamento\3.4.tratamento_variaveis\3.4.1.diagnostico_variaveis\resultados\diagnostico_variaveis.csv
+2026-12-07 20:08:40,667 - INFO - Execução finalizada com sucesso.
